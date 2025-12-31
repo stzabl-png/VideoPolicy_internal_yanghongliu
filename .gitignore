@@ -1,0 +1,318 @@
+# ============================================================
+# Universal Git Ignore Template
+# ============================================================
+
+# ========================
+# Operating System Files
+# ========================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+.directory
+.dolphinview
+
+# ========================
+# IDE & Editor Files
+# ========================
+
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse
+.settings/
+.project
+.classpath
+bin/
+.metadata
+
+# Sublime Text
+*.sublime-*
+sublime-text-*
+
+# Vim
+*.swp
+*.swo
+*~
+[._]*.s[a-w][a-z]
+[._]s[a-w][a-z]
+Session.vim
+
+# ========================
+# Temporary & Cache Files
+# ========================
+
+# General temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+*.sav
+*.dump
+
+# Cache directories
+.cache/
+.parcel-cache/
+.eslintcache
+.nyc_output
+
+# ========================
+# Build & Output Directories
+# ========================
+
+# Common build directories
+build/
+dist/
+out/
+target/
+bin/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Package directories
+pkg/
+
+# ========================
+# Dependency Directories
+# ========================
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+
+# Ruby
+*.gem
+.bundle/
+.ruby-version
+.rvmrc
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+.gradle/
+
+# PHP
+vendor/
+composer.lock
+
+# Go
+/bin/
+/pkg/
+
+# Rust
+/target/
+
+# ========================
+# Log Files
+# ========================
+
+# Application logs
+*.log
+logs/
+*.logs
+
+# Debug logs
+debug.log
+npm-debug.log*
+yarn-debug.log*
+
+# ========================
+# Environment & Configuration
+# ========================
+
+# Environment variables (sensitive data)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Configuration overrides
+config.local.*
+settings.local.*
+
+# Secret files
+*.key
+*.pem
+*.cert
+*.crt
+*.priv
+
+# ========================
+# Documentation & Coverage
+# ========================
+
+# Generated documentation
+_site/
+.sass-cache/
+.jekyll-cache/
+docs/_build/
+site/
+
+# Test coverage
+.coverage
+.coverage.*
+htmlcov/
+*.lcov
+
+# ========================
+# Package Manager Files
+# ========================
+
+# Note: Lock files are often committed in modern practice
+# Uncomment below if you don't want to commit lock files
+# package-lock.json
+# yarn.lock
+# composer.lock
+# Gemfile.lock
+# Pipfile.lock
+
+# ========================
+# OS-Specific Ignore Files
+# ========================
+
+# Keep the directory but ignore contents
+logs/*
+!logs/.gitkeep
+temp/*
+!temp/.gitkeep
+cache/*
+!cache/.gitkeep
+
+# ========================
+# Database & Data Files
+# ========================
+
+# SQLite
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Local databases
+*.mdf
+*.ldf
+
+# ========================
+# Miscellaneous
+# ========================
+
+# Archives
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+
+# Media files (uncomment if needed)
+*.mp4
+*.mp3
+*.avi
+*.mov
+
+# Large files
+*.pdf
+*.psd
+*.ai
+*.sketch
+
+
+
+
+
+# ============================================================
+# Project Specific
+# ============================================================
+
+
+
+
+# relative path
+kept_data/
+data/
+data_dp3/
+data_std/
+data_zarr/
+data_video/
+data_*/
+labels/
+outputs/
+
+
+
+
+dp3/outputs
+
+# .
+weights
+*.zip
+*.tar.gz
+*.tar.bz2
+.npz
+.npy
+
+*.pt
+*.pth
+*.ckpt
+*.ckpt.*
+
+*.pth.tar
+*.h5
+*.hdf5
+*.model
+*.weights
+*.tfcheckpoint
+*.torchsave
+*.safetensors
+
+libRM_Base.so*
+
+*.pkl

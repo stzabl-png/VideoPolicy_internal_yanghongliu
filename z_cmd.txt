@@ -1,0 +1,33 @@
+ 
+
+conda activate videopolicy
+conda activate hawor
+realsense-viewer
+
+conda remove --name videopolicy --all -y
+conda create --name videopolicy --clone dp3
+
+
+cys@172.16.1.7
+
+realman arm viz
+http://192.168.100.100/#/
+
+
+
+rm -rf .git
+git init
+git add .
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/jiayuanzhang0/VideoPolicy_internal.git
+git push -u origin main
+
+
+git add .
+git commit -m "working..."
+git push -u origin main
+
+
+
+sudo chmod 777 /dev/ttyUSB0

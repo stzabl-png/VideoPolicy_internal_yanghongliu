@@ -1,0 +1,69 @@
+# Robot Configuration
+robot:
+  # DOF limits for robot arms
+  dof_limits:
+    lower: [-3.1, -2.268, -3.1, -2.355, -3.1, -2.233, -6.28]
+    upper: [ 3.1,  2.268,  3.1,  2.355,  3.1,  2.233,  6.28]
+  
+  # Hand configuration
+  hands:
+    left:
+      port: "/dev/ttyUSB0"
+      # [thumb, 1.0, 1.0, 1.0, xiaomuzhi, 0.0]
+      default_open  : [1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+      default_close : [0.5, 0.5, 0.5, 0.5, 0.5, 1.0]
+      
+    # right:
+    #   port: "/dev/ttyUSB1"
+    #   default_open  : [1.0, 1.0, 1.0, 1.0, 1.0, 0.0]
+    #   default_close : [0.5, 0.5, 0.5, 0.5, 0.5, 0.0]
+
+
+  # Arm configuration
+  arms:
+    left:
+      ip: "192.168.100.100"
+      # init_xyz_wxyz: [-0.28469199, 0.42219999, -0.065057, 0.01448245, 0.39782991, 0.68725542, 0.60761962] # sideway
+      init_xyz_wxyz: [-0.244047, 0.23210999, -0.071035, 0.08070928, 0.40489107,0.61090504,  0.67553258]
+    # right:
+    #   ip: "192.168.100.101"
+    #   # init_qpos: [0.36939895, -1.42726047, 0.32529447, -0.78829542, -1.78686804, 0.85681702, 2.33696087]  # generation 2 arm
+    #   # init_qpos: [0.36939895, -1.42726047, 0.32529447, -0.78829542, -1.78686804, 0.85681702, 2.03696087]
+    #   init_qpos: [-2.167349903742394335e-01,-1.637258441275023069e+00,8.871159367573434595e-01,-8.695928694168401085e-01,-3.055233796289575920e+00,9.486388195217545505e-01,2.301199148417772733e+00 ]
+
+
+
+# Camera Configuration
+cameras:
+  third:
+    # sn: "034422072363"
+    sn: "949122070355"
+    resolution: [480, 640]
+    n_pc: 4096
+    
+# Model Configuration
+sam:
+  checkpoint: "/home/zhangjiayuan/Downloads/a_important/sam_vit_h_4b8939.pth"
+  model_type: "vit_h"
+  
+
+# Logging Configuration
+logging:
+  exp_name: "test"
+
+# Control Parameters
+control:
+  arm_trajectory:
+    # interpolation_num: 20  # 轨迹插值点数
+    interpolation_num: 20  # 轨迹插值点数   
+    position_error_threshold: 0.03  # 位置误差阈值
+  monitor:
+    max_episode_duration: 1000  # 最大执行时间(秒)
+
+# Visualization Configuration
+visualization:
+  bbox:
+    color: [0.8, 0.2, 0.2]  # 边界框颜色 [R, G, B] 绿色
+    linewidth: 2        # 边界框线宽
+  mask:
+    color: [0.1, 0.5, 1, 0.6]  # 掩码颜色 [R, G, B, Alpha] 蓝色半透明

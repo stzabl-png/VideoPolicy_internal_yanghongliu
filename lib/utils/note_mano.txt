@@ -1,0 +1,31 @@
+The code uses the MANO hand model convention for representing hand poses. The init_hand_pose starts as rotation matrices (shape: B x T x 15 x 3 x 3, where 15 is the number of articulated joints excluding the wrist) and is converted to axis-angle representation (shape: B x T x 15 x 3, or flattened to 45 values per frame/hand) via rotation_matrix_to_angle_axis. This function (likely from a library like PyTorch3D or similar, based on the import) converts each joint's 3x3 SO(3) rotation matrix independently to a 3D axis-angle vector, where the vector's direction is the rotation axis (unit vector) and its magnitude is the rotation angle in radians.
+The wrist rotation is handled separately as init_root_orient (global orientation, also converted to a single 3D axis-angle vector). The init_hand_pose specifically covers the 15 finger joints in MANO's standard kinematic tree order, which follows a breadth-first traversal starting from the palm:
+
+Joints 0-2 (axis-angle indices 0:9): Index finger
+0 (0:3): Metacarpophalangeal (MCP)
+1 (3:6): Proximal interphalangeal (PIP)
+2 (6:9): Distal interphalangeal (DIP)
+
+Joints 3-5 (axis-angle indices 9:18): Middle finger
+3 (9:12): MCP
+4 (12:15): PIP
+5 (15:18): DIP
+
+Joints 6-8 (axis-angle indices 18:27): Pinky finger !
+6 (18:21): MCP
+7 (21:24): PIP
+8 (24:27): DIP
+
+Joints 9-11 (axis-angle indices 27:36): Ring finger !
+9 (27:30): MCP
+10 (30:33): PIP
+11 (33:36): DIP
+
+
+Joints 12-14 (axis-angle indices 36:45): Thumb
+12 (36:39): Carpometacarpal (CMC)
+13 (39:42): MCP
+14 (42:45): Interphalangeal (IP)
+
+
+This order is implicit in the HAWOR model (derived from MANO) and preserved through the conversions. For left hands, the code applies sign flips to the y/z components of the axis-angle vectors (to account for mirroring), but the joint correspondence remains the same. The final pred_hand_pose tensor (shape: 2 x num_frames x 45) stores these flattened axis-angles, with dim=0 for left/right hands.

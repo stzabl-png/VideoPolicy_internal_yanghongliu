@@ -1,0 +1,487 @@
+{
+    "tasks": [
+        {
+            "category": "日用品类",
+            "task_name": "把物品放在框子里",
+            "scene_setup": "桌面上有一个空框子和若干散乱的物体（如笔、瓶子、书、夹子）",
+            "language_command": "抓取一个物体，放进框子里。",
+            "notes": "应随机初始化物体种类、位置和朝向。"
+        },
+        {
+            "category": "日用品类",
+            "task_name": "把物品放在抽屉里",
+            "scene_setup": "桌面上有一个带抽屉的柜子，抽屉关闭，桌上有若干散乱物体。",
+            "language_command": "打开抽屉，把一个物体放进去，然后关上抽屉。",
+            "notes": "应随机初始化物体种类、位置。包含打开和关闭抽屉的完整流程。"
+        },
+        {
+            "category": "日用品类",
+            "task_name": "把物品放在柜子里",
+            "scene_setup": "桌面上有一个带门的柜子，门关闭，桌上有若干散乱物体。",
+            "language_command": "打开柜门，把一个物体放进去，然后关上柜门。",
+            "notes": "应随机初始化物体种类、位置。"
+        },
+        {
+            "category": "日用品类",
+            "task_name": "叠放一次性纸杯",
+            "scene_setup": "桌面上有多个散乱放置的一次性纸杯。",
+            "language_command": "把这些纸杯叠放在一起。",
+            "notes": "应随机初始化纸杯的位置和朝向。"
+        },
+        {
+            "category": "日用品类",
+            "task_name": "把书放在一起",
+            "scene_setup": "桌面上有多本书籍散乱放置。",
+            "language_command": "把这些书整理到一起，叠放整齐。",
+            "notes": "应随机初始化书籍的位置和朝向。"
+        },
+        {
+            "category": "日用品类",
+            "task_name": "把笔放进笔筒",
+            "scene_setup": "桌面上有一个笔筒和多支散乱的笔（中性笔、铅笔、马克笔）。",
+            "language_command": "把这些笔都插进笔筒里。",
+            "notes": "应随机初始化笔的种类、位置和朝向。"
+        },
+        {
+            "category": "日用品类",
+            "task_name": "把笔从笔筒倒出来",
+            "scene_setup": "笔筒里插着多支笔，放在桌面上。",
+            "language_command": "把笔筒里的笔都倒到桌子上。",
+            "notes": "应随机初始化笔在笔筒内的初始状态。"
+        },
+        {
+            "category": "日用品类",
+            "task_name": "把文件放到文件夹里",
+            "scene_setup": "桌面上有一个空文件夹和多张散乱的纸张或便利贴。",
+            "language_command": "拿起这些纸，把它们夹进文件夹里。",
+            "notes": "应随机初始化纸张的位置和朝向。"
+        },
+        {
+            "category": "日用品类",
+            "task_name": "物品分类-找食品",
+            "scene_setup": "桌面上散乱放置着食品（如膨化食品、饮料）和非食品（如笔、书、夹子）。",
+            "language_command": "找到所有的食品，并把它们集中放在桌子[左边/右边/中间]。",
+            "notes": "应随机初始化所有物体位置，且食品集中的位置（左/右/中）需在每次采集时变换。"
+        },
+        {
+            "category": "日用品类",
+            "task_name": "物品分类-矿泉水瓶",
+            "scene_setup": "桌面上散乱放置着多个矿泉水瓶和其他物体（如书、盒子）。",
+            "language_command": "把所有的矿泉水瓶挑出来，放在一起。",
+            "notes": "应随机初始化所有物体位置。"
+        },
+        {
+            "category": "日用品类",
+            "task_name": "在框子里找物品",
+            "scene_setup": "一个框子里混放着多种小物体（如笔、耳机、瓶子、卷笔刀）。",
+            "language_command": "在框子里找到[耳机/书/瓶子/卷笔刀/笔/盒子/手机]并拿出来。",
+            "notes": "应随机初始化目标物体在框子内的位置，并被其他物体部分遮盖。"
+        },
+        {
+            "category": "日用品类",
+            "task_name": "在抽屉里找物品",
+            "scene_setup": "抽屉里混放着多种小物体。",
+            "language_command": "打开抽屉，找到[耳机/书/瓶子/卷笔刀/笔/盒子/手机]并拿出来。",
+            "notes": "应随机初始化目标物体在抽屉内的位置。"
+        },
+        {
+            "category": "日用品类",
+            "task_name": "打开再关闭盒子",
+            "scene_setup": "桌面上有一个关闭的带盖盒子。",
+            "language_command": "打开这个盒子，然后再把它盖上。",
+            "notes": "应随机初始化盒子的位置和朝向。"
+        },
+        {
+            "category": "日用品类",
+            "task_name": "把书翻开再合上",
+            "scene_setup": "桌面上有一本合上的书。",
+            "language_command": "把这本书翻开，然后再合上。",
+            "notes": "应随机初始化书的位置和翻开的角度。"
+        },
+        {
+            "category": "日用品类",
+            "task_name": "把水平放到零食旁边",
+            "scene_setup": "桌面上有一瓶水和一包零食，二者有一定距离。",
+            "language_command": "把这瓶水移到零食旁边。",
+            "notes": "应随机初始化水和零食的相对位置。"
+        },
+        {
+            "category": "日用品类",
+            "task_name": "摆正-立起瓶子",
+            "scene_setup": "桌面上有一个倒下的瓶子。",
+            "language_command": "把这个瓶子立起来。",
+            "notes": "应随机初始化瓶子倒下的方向。"
+        },
+        {
+            "category": "日用品类",
+            "task_name": "摆正-摆正盒子",
+            "scene_setup": "桌面上有一个放置歪斜的盒子。",
+            "language_command": "把这个盒子摆正。",
+            "notes": "应随机初始化盒子歪斜的角度。"
+        },
+        {
+            "category": "日用品类",
+            "task_name": "把物体推到指定区域",
+            "scene_setup": "桌面上有多个物体分散放置。",
+            "language_command": "把这些物体都推到桌子[中间/左边/右边]。",
+            "notes": "应随机初始化物体位置，并指定不同的目标区域。"
+        },
+        {
+            "category": "日用品类",
+            "task_name": "物品换手",
+            "scene_setup": "机械臂初始时抓着一个物体。",
+            "language_command": "把这个物体换到另一只手上。",
+            "notes": "应随机初始化被抓物体的种类和姿态。"
+        },
+        {
+            "category": "日用品类",
+            "task_name": "拧瓶盖",
+            "scene_setup": "桌面上有一个盖着盖子的瓶子（如饮料瓶、洗发水瓶）。",
+            "language_command": "把瓶盖拧下来。 / 把瓶盖拧回去。",
+            "notes": "应随机初始化瓶子的位置和朝向。需包含拧开和拧紧两个任务。"
+        },
+        {
+            "category": "日用品类",
+            "task_name": "拆卸纸箱子",
+            "scene_setup": "桌面上有一个用胶带封好的小纸箱。",
+            "language_command": "把这个纸箱子拆开。",
+            "notes": "应随机初始化纸箱的朝向和封口位置。"
+        },
+        {
+            "category": "日用品类",
+            "task_name": "拼乐高",
+            "scene_setup": "桌面上有散乱的乐高积木块和一个部分拼好的乐高底座。",
+            "language_command": "继续拼装这些乐高积木。",
+            "notes": "应随机初始化积木块的位置，并要求拼装多层结构。"
+        },
+        {
+            "category": "日用品类",
+            "task_name": "抽纸巾",
+            "scene_setup": "桌面上有一盒抽纸。",
+            "language_command": "从纸盒里抽一张纸巾出来。",
+            "notes": "应随机初始化纸盒的位置和朝向。"
+        },
+        {
+            "category": "日用品类",
+            "task_name": "叠抹布",
+            "scene_setup": "桌面上有一块平铺或团在一起的抹布。",
+            "language_command": "把这块抹布折叠整齐。",
+            "notes": "应随机初始化抹布的初始状态（平铺或团起）。"
+        },
+        {
+            "category": "日用品类",
+            "task_name": "叠毛巾",
+            "scene_setup": "桌面上有一条平铺或团在一起的毛巾。",
+            "language_command": "把这条毛巾折叠整齐。",
+            "notes": "应随机初始化毛巾的初始状态。"
+        },
+        {
+            "category": "日用品类",
+            "task_name": "捏橡皮泥-成球",
+            "scene_setup": "桌面上有一块橡皮泥。",
+            "language_command": "把这块橡皮泥捏成一个球。",
+            "notes": "应随机初始化橡皮泥的形状。"
+        },
+        {
+            "category": "日用品类",
+            "task_name": "捏橡皮泥-成方形",
+            "scene_setup": "桌面上有一块橡皮泥。",
+            "language_command": "把这块橡皮泥捏成一个方块。",
+            "notes": "应随机初始化橡皮泥的形状。"
+        },
+        {
+            "category": "日用品类",
+            "task_name": "叠上衣",
+            "scene_setup": "桌面上散乱放着一堆衣服，其中包含上衣。",
+            "language_command": "从这堆衣服里取一件上衣，把它叠好。",
+            "notes": "应随机初始化衣服的堆放状态。"
+        },
+        {
+            "category": "日用品类",
+            "task_name": "叠裤子",
+            "scene_setup": "桌面上散乱放着一堆衣服，其中包含裤子。",
+            "language_command": "从这堆衣服里取一条裤子，把它叠好。",
+            "notes": "应随机初始化衣服的堆放状态。"
+        },
+        {
+            "category": "日用品类",
+            "task_name": "衣服放入/拿出盆子",
+            "scene_setup": "桌面上有一堆衣服和一个空盆子。",
+            "language_command": "把这些衣服一件一件拿起来放进盆子里。 / 现在再把衣服从盆子里一件一件拿出来。",
+            "notes": "应随机初始化衣服的堆放状态。包含放入和拿出两个阶段，中间有停顿。"
+        },
+        {
+            "category": "日用品类",
+            "task_name": "把衣服挂在衣架上",
+            "scene_setup": "桌面上散乱放着衣服，旁边有一个立着的衣架。",
+            "language_command": "取一件衣服，把它挂到衣架上。",
+            "notes": "应随机初始化衣服的状态（散乱或平放）。"
+        },
+        {
+            "category": "日用品类",
+            "task_name": "从袋子取衣服",
+            "scene_setup": "一个袋子里装有多件衣服，袋口敞开或收紧。",
+            "language_command": "从袋子里取出一件衣服，并把它平铺在桌面上。",
+            "notes": "应随机初始化衣服在袋内的状态和袋口的松紧。"
+        },
+        {
+            "category": "日用品类",
+            "task_name": "用抹布擦桌子",
+            "scene_setup": "桌面上有一块抹布和一片撒有灰尘/颗粒物的区域。",
+            "language_command": "用抹布把这块区域擦干净。",
+            "notes": "应随机初始化污渍区域和抹布的位置。"
+        },
+        {
+            "category": "日用品类",
+            "task_name": "用抹布擦眼镜",
+            "scene_setup": "桌面上有一副眼镜和一块小抹布。",
+            "language_command": "用抹布把眼镜片擦一下。",
+            "notes": "应随机初始化眼镜和抹布的位置。"
+        },
+        {
+            "category": "日用品类",
+            "task_name": "打开卷轴",
+            "scene_setup": "桌面上有一个卷起的书画卷轴。",
+            "language_command": "把这个卷轴展开。",
+            "notes": "应随机初始化卷轴的紧实程度。"
+        },
+        {
+            "category": "普通工具类",
+            "task_name": "用螺丝刀拧螺丝",
+            "scene_setup": "一块木板上有数个未拧入的螺丝，旁边有一把螺丝刀。",
+            "language_command": "用螺丝刀把这些螺丝拧进木板里。",
+            "notes": "应随机初始化螺丝和螺丝刀的位置。"
+        },
+        {
+            "category": "普通工具类",
+            "task_name": "用扳手拧螺帽",
+            "scene_setup": "一个螺栓上套着螺帽，旁边有一把扳手。",
+            "language_command": "用扳手把螺帽拧紧/拧松。",
+            "notes": "应随机初始化螺栓夹具和扳手的位置。"
+        },
+        {
+            "category": "普通工具类",
+            "task_name": "擦白板",
+            "scene_setup": "一块白板上画有笔迹，旁边有板擦。",
+            "language_command": "用板擦把白板擦干净。",
+            "notes": "应随机初始化笔迹的分布。"
+        },
+        {
+            "category": "普通工具类",
+            "task_name": "用剪刀剪纸",
+            "scene_setup": "桌面上有一张纸和一把剪刀。",
+            "language_command": "用剪刀把这张纸剪开。",
+            "notes": "应随机初始化纸和剪刀的位置。注意安全性。"
+        },
+        {
+            "category": "普通工具类",
+            "task_name": "用锤子敲击",
+            "scene_setup": "一个桌面上有一个钉子和一把锤子。",
+            "language_command": "用锤子把钉子敲进去一点。",
+            "notes": "应随机初始化钉子和锤子的位置。注意安全性，模拟动作即可。"
+        },
+        {
+            "category": "电气类",
+            "task_name": "插拔插头",
+            "scene_setup": "一个接线板和一个电器的插头分开放置。",
+            "language_command": "把这个插头插到接线板上。 / 把插头从接线板上拔下来。",
+            "notes": "应随机初始化插头和插座的位置。确保电器不通电。"
+        },
+        {
+            "category": "电气类",
+            "task_name": "按按钮",
+            "scene_setup": "一个设备面板上有一个或多个按钮。",
+            "language_command": "按下这个红色的按钮。",
+            "notes": "应随机初始化设备面板的朝向。"
+        },
+        {
+            "category": "电气类",
+            "task_name": "用扫码枪扫码",
+            "scene_setup": "几个物体（如盒子、书）上有条形码，旁边有一个扫码枪。",
+            "language_command": "拿起扫码枪，扫一下这个盒子上的条码。",
+            "notes": "应随机初始化物体和扫码枪的位置，并确保条码朝上。"
+        },
+        {
+            "category": "电气类",
+            "task_name": "打开笔记本电脑",
+            "scene_setup": "桌面上有一台合上的笔记本电脑。",
+            "language_command": "把笔记本电脑打开。",
+            "notes": "应随机初始化电脑的位置和朝向。"
+        },
+        {
+            "category": "电气类",
+            "task_name": "关闭笔记本电脑",
+            "scene_setup": "桌面上有一台打开的笔记本电脑。",
+            "language_command": "把笔记本电脑合上。",
+            "notes": "应随机初始化电脑的位置和屏幕角度。"
+        },
+        {
+            "category": "化工类",
+            "task_name": "盖住酒精灯",
+            "scene_setup": "桌面上有一个正在燃烧（模拟）的酒精灯和一个灯帽。",
+            "language_command": "用灯帽盖灭酒精灯。",
+            "notes": "使用模拟火焰，严禁使用明火。随机初始化酒精灯和灯帽的位置。"
+        },
+        {
+            "category": "化工类",
+            "task_name": "用抹布盖住酒精",
+            "scene_setup": "桌面上有一瓶打翻的酒精（用清水模拟）和一块抹布。",
+            "language_command": "快用抹布盖住洒出来的酒精。",
+            "notes": "使用清水模拟酒精。应随机初始化瓶子和抹布的位置。"
+        },
+        {
+            "category": "化工类",
+            "task_name": "打扫摔碎的酒精灯",
+            "scene_setup": "桌面上有摔碎的酒精灯（模拟道具）和清扫工具（刷子、簸箕）。",
+            "language_command": "小心地把这些碎片打扫干净。",
+            "notes": "使用无害材料模拟玻璃碎片。应随机初始化碎片分布。"
+        },
+        {
+            "category": "人机交互类",
+            "task_name": "摆出手势-竖大拇指",
+            "scene_setup": "一个假手模型放在桌面上。",
+            "language_command": "让这只手摆出“竖起大拇指”的手势。",
+            "notes": "应随机初始化假手的初始姿态。"
+        },
+        {
+            "category": "人机交互类",
+            "task_name": "摆出手势-胜利",
+            "scene_setup": "一个假手模型放在桌面上。",
+            "language_command": "让这只手摆出“胜利”的手势。",
+            "notes": "应随机初始化假手的初始姿态。"
+        },
+        {
+            "category": "人机交互类",
+            "task_name": "给假人戴帽子",
+            "scene_setup": "一个假人模型（无帽）和一项帽子放在桌面上。",
+            "language_command": "把这顶帽子给假人戴上。",
+            "notes": "应随机初始化假人、帽子的位置和朝向。"
+        },
+        {
+            "category": "人机交互类",
+            "task_name": "给假人披围巾",
+            "scene_setup": "一个假人模型和一条围巾放在桌面上。",
+            "language_command": "把这条围巾给假人披上。",
+            "notes": "应随机初始化假人、围巾的位置和状态。"
+        },
+        {
+            "category": "食品和餐具类",
+            "task_name": "倒水",
+            "scene_setup": "桌面上有一个茶壶（内有水）和一个空茶杯。",
+            "language_command": "拿起茶壶，把水倒进茶杯里。",
+            "notes": "用水模拟，应随机初始化茶壶和茶杯的位置。"
+        },
+        {
+            "category": "食品和餐具类",
+            "task_name": "把瓶子放进冰柜",
+            "scene_setup": "一个模拟冰柜（小冰箱模型）和一个瓶子放在桌面上。",
+            "language_command": "打开冰柜门，把瓶子放进去，然后关上门。",
+            "notes": "应随机初始化瓶子和冰柜的位置。"
+        },
+        {
+            "category": "食品和餐具类",
+            "task_name": "插吸管",
+            "scene_setup": "桌面上有一杯饮料和一根独立包装的吸管。",
+            "language_command": "拿起吸管，插进杯子里。",
+            "notes": "应随机初始化杯子和吸管的位置。"
+        },
+        {
+            "category": "食品和餐具类",
+            "task_name": "咖啡加糖",
+            "scene_setup": "桌面上有一杯咖啡、一个糖罐和一把勺子。",
+            "language_command": "用勺子舀一勺糖，加到咖啡里。",
+            "notes": "应随机初始化咖啡、糖罐和勺子的位置。"
+        },
+        {
+            "category": "食品和餐具类",
+            "task_name": "调酒",
+            "scene_setup": "桌面上有几种不同的酒瓶（模拟）和一个空杯子。",
+            "language_command": "依次把这些酒都倒进这个杯子里。",
+            "notes": "用有色水模拟酒。应随机初始化酒瓶和杯子的顺序与位置。"
+        },
+        {
+            "category": "食品和餐具类",
+            "task_name": "用叉子叉面包",
+            "scene_setup": "桌面上有一块面包和一把叉子。",
+            "language_command": "用叉子把这块面包叉起来。",
+            "notes": "应随机初始化面包和叉子的位置。"
+        },
+        {
+            "category": "食品和餐具类",
+            "task_name": "把食物放在托盘上",
+            "scene_setup": "桌面上有几个食物（如膨化食品、饮料）和一个空托盘。",
+            "language_command": "把这些食物都放到托盘上。",
+            "notes": "应随机初始化食物和托盘的位置。"
+        },
+        {
+            "category": "食品和餐具类",
+            "task_name": "把碗放进柜子里",
+            "scene_setup": "桌面上有几个碗和一个打开的柜子。",
+            "language_command": "把这些碗放进柜子里。",
+            "notes": "应随机初始化碗和柜子的位置。"
+        },
+        {
+            "category": "食品和餐具类",
+            "task_name": "用筷子搅咖啡",
+            "scene_setup": "桌面上有一杯咖啡和一双筷子。",
+            "language_command": "用筷子搅拌一下咖啡。",
+            "notes": "应随机初始化咖啡杯和筷子的位置。"
+        },
+        {
+            "category": "食品和餐具类",
+            "task_name": "用小刷子刷碗",
+            "scene_setup": "桌面上有一个脏的碗（模拟污渍）和一把小刷子。",
+            "language_command": "用刷子把这个碗刷干净。",
+            "notes": "应随机初始化碗和刷子的位置，模拟污渍。"
+        },
+        {
+            "category": "食品和餐具类",
+            "task_name": "清扫桌面颗粒物-大米",
+            "scene_setup": "桌面上散落着一些大米，旁边有刷子和簸箕。",
+            "language_command": "把这些大米扫进簸箕里。",
+            "notes": "应随机初始化颗粒物的分布区域。"
+        },
+        {
+            "category": "食品和餐具类",
+            "task_name": "清扫桌面颗粒物-茶叶",
+            "scene_setup": "桌面上散落着一些茶叶，旁边有刷子和簸箕。",
+            "language_command": "把这些茶叶清理干净。",
+            "notes": "应随机初始化颗粒物的分布区域。"
+        },
+        {
+            "category": "食品和餐具类",
+            "task_name": "倒颗粒物-米进碗",
+            "scene_setup": "桌面上有一个量杯（内装米）、一个空碗和一些散米。",
+            "language_command": "用量杯舀起一些米，倒进碗里。",
+            "notes": "应随机初始化量杯、碗和散米的位置。"
+        },
+        {
+            "category": "艺术类",
+            "task_name": "弹小钢琴",
+            "scene_setup": "桌面上有一个儿童钢琴玩具。",
+            "language_command": "弹奏一下这个钢琴。",
+            "notes": "应随机初始化钢琴的朝向和开合状态（如有）。"
+        },
+        {
+            "category": "艺术类",
+            "task_name": "敲击木琴",
+            "scene_setup": "桌面上有一个木琴和琴槌。",
+            "language_command": "用琴槌敲击木琴。",
+            "notes": "应随机初始化木琴和琴槌的位置。"
+        },
+        {
+            "category": "艺术类",
+            "task_name": "写毛笔字",
+            "scene_setup": "桌面上铺有宣纸，旁边有毛笔和墨盒（模拟用清水）。",
+            "language_command": "拿起毛笔，写一个字。",
+            "notes": "用清水代替墨汁。应随机初始化纸、笔、墨的位置。"
+        },
+        {
+            "category": "艺术类",
+            "task_name": "画简笔画",
+            "scene_setup": "桌面上有一张画纸和一盒彩笔（马克笔）。",
+            "language_command": "用笔画一个简单的图案（比如一个苹果）。",
+            "notes": "应随机初始化画纸和彩笔的位置与颜色。"
+        }
+    ]
+}

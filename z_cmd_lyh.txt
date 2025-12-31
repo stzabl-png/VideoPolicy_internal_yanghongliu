@@ -1,0 +1,42 @@
+1. 激活环境
+conda activate videopolicy
+    已配置好的机器人 + DP3 运行环境
+    (videopolicy) zhangjiayuan@jyzhang:/data/Project/videopolicy$ 
+
+2. 开放硬件权限
+sudo chmod 777 /dev/ttyUSB0
+
+3. 采集真实机器人数据
+python /data/Project/videopolicy/robot_data/scripts1_collect_robot_data/1_collect.py
+
+4. 人工标注关键区域
+python /data/Project/videopolicy/robot_data/scripts2_manual_labelling/1_label_mask.py
+
+5. 转换为 HaWoR / Dex 格式
+python /data/Project/videopolicy/robot_data/scripts4_convert_to_training_data/1_transform_frame_realman2hawor_dex.py
+
+6. 适配为 DP3 训练数据
+python /data/Project/videopolicy/robot_data/scripts4_convert_to_training_data/2_adapt_dp3.py
+
+7. 转换为高效存储格式
+python /data/Project/videopolicy/robot_data/scripts4_convert_to_training_data/3_hdf5_to_zarr.py
+
+check: dp3.yaml start_ckpt_path = null!!
+8. 训练 Diffusion Policy 模型
+bash dp3/scripts/train_policy.sh dp3 grasping 251230 0 0
+
+```
+训练好之后，把 output/grasping-dp3 里 epoch = 3000 的部分复制，
+粘贴到 inference.py 的 start_ckpt_path = "..."，然后跑 inference
+```
+
+9. 模型推理与真实执行
+python /data/Project/videopolicy/dp3/inference.py --manual --save_deployment_data
+
+1_collect.py
+23 nsteps = 一次完整动作从开始到结束，被系统记录下来的总时间长度。
+156 keystep = 在这条完整动作轨迹中，“抓取实际发生”的那个时间点。
+139/185/186/203/204 trajectory_data: 
+    trajectory_data = np.zeros((nsteps, 13)) 7 维：机械臂位姿（四元数）+ 6 维：手指角度
+
+config.yaml:   # Hand configuration 告诉系统“手在什么姿态算是张开 / 闭合 / 初始状态”

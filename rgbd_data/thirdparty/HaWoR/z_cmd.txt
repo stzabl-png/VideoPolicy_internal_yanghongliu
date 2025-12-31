@@ -1,0 +1,22 @@
+
+conda activate hawor
+
+wget https://huggingface.co/spaces/rolpotamias/WiLoR/resolve/main/pretrained_models/detector.pt -P ./weights/external/
+wget https://huggingface.co/ThunderVVV/HaWoR/resolve/main/hawor/checkpoints/hawor.ckpt -P ./weights/hawor/checkpoints/
+wget https://huggingface.co/ThunderVVV/HaWoR/resolve/main/hawor/checkpoints/infiller.pt -P ./weights/hawor/checkpoints/
+wget https://huggingface.co/ThunderVVV/HaWoR/resolve/main/hawor/model_config.yaml -P ./weights/hawor/
+
+
+
+python demo.py --video_path ./example/segment_018.mp4  --vis_mode world 
+python demo.py --video_path ./example/top_camera_rgb.mp4  --vis_mode world 
+
+# python demo.py --video_path ./example/top_camera_rgb.mp4  --vis_mode world --img_focal 315
+
+
+
+
+
+
+
+

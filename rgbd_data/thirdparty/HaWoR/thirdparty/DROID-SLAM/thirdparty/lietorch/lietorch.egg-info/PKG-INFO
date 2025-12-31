@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: lietorch
+Version: 0.2
+Summary: Lie Groups for PyTorch
+License-File: LICENSE
+Dynamic: license-file
+Dynamic: summary

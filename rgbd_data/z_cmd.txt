@@ -1,0 +1,27 @@
+
+
+# collect data
+conda activate videopolicy
+python rgbd_data/scripts1_data_collection/1_record_vid.py
+
+# labeling
+python rgbd_data/scripts2_manual_labelling/1_label_mask.py
+
+# run hawor
+conda activate hawor
+python rgbd_data/scripts3_generate_std_data/1_hawor.py
+
+# data conversion
+conda activate videopolicy
+python rgbd_data/scripts3_generate_std_data/2_integrate_hdf5.py
+python rgbd_data/scripts4_convert_to_training_data/O/1_adapt_dp3_vis.py
+conda activate hawor
+python rgbd_data/thirdparty/HaWoR/z_scale_hawor_and_scene.py
+
+python rgbd_data/scripts4_convert_to_training_data/1_adapt_dp3.py
+python rgbd_data/scripts4_convert_to_training_data/2_hdf5_to_zarr.py
+
+
+# vis
+conda activate hawor
+python rgbd_data/thirdparty/HaWoR/z_scale_hawor_and_scene.py --hands_path /data/Project/videopolicy/rgbd_data/outputs/hawor/test/0/hawor_mano_output.hdf5 --scene_path  /data/Project/videopolicy/rgbd_data/data_dp3_WO_mask/test/0.hdf5
